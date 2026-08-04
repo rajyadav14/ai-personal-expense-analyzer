@@ -1,0 +1,31 @@
+date,description,category,amount,payment_method
+2026-01-02,House Rent,Housing,37500,Bank Transfer
+2026-01-03,Grocery Store,Groceries,4200,Credit Card
+2026-01-05,Electricity Bill,Utilities,1800,UPI
+2026-01-07,Restaurant Dinner,Food,1600,Credit Card
+2026-01-10,Fuel,Transport,2500,UPI
+2026-01-12,Online Course,Education,3500,Credit Card
+2026-01-15,Mobile Recharge,Utilities,799,UPI
+2026-01-18,Movie Tickets,Entertainment,1200,Credit Card
+2026-01-20,Medical Checkup,Healthcare,2200,UPI
+2026-01-22,Clothing,Shopping,5500,Credit Card
+2026-02-02,House Rent,Housing,37500,Bank Transfer
+2026-02-04,Grocery Store,Groceries,4600,Credit Card
+2026-02-06,Electricity Bill,Utilities,2100,UPI
+2026-02-08,Restaurant Dinner,Food,2300,Credit Card
+2026-02-11,Cab Travel,Transport,1800,UPI
+2026-02-14,Valentine Dinner,Food,6500,Credit Card
+2026-02-18,Streaming Subscription,Entertainment,999,Credit Card
+2026-02-20,Gym Membership,Healthcare,2500,UPI
+2026-02-23,Electronic Gadget,Shopping,18500,Credit Card
+2026-02-27,Internet Bill,Utilities,1200,UPI
+2026-03-02,House Rent,Housing,37500,Bank Transfer
+2026-03-04,Grocery Store,Groceries,3900,Credit Card
+2026-03-06,Electricity Bill,Utilities,1950,UPI
+2026-03-09,Restaurant Dinner,Food,1700,Credit Card
+2026-03-12,Fuel,Transport,2800,UPI
+2026-03-15,Books,Education,1800,Credit Card
+2026-03-18,Weekend Trip,Travel,15000,Credit Card
+2026-03-21,Health Insurance,Healthcare,9000,Bank Transfer
+2026-03-25,Online Shopping,Shopping,7200,Credit Card
+2026-03-28,Internet Bill,Utilities,1200,UPI
